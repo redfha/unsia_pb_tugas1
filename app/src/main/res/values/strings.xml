@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Kalkulator BMI</string>
+    <string name="hint_weight">Berat Badan (kg)</string>
+    <string name="hint_height">Tinggi Badan (cm)</string>
+    <string name="btn_calculate">Hitung BMI</string>
+    <string name="result_placeholder">Masukkan data dan tekan hitung.</string>
+</resources>
